@@ -1,1 +1,1 @@
-[ add ERD ]
+![](https://github.com/Jos-HZ/den-doelder-project/blob/58355a1b3cfb6d9c59faae71a538e5a15bfab3c3/public/img/wiki/database-design.jpg)
