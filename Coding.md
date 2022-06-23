@@ -13,4 +13,4 @@ Your views for this CRUD are still in the default location, just because a teach
 Controllers are done in the same way as the views, there is a folder per role, in this folder you put controller "_ProductionWorkerController_" so it stays organized.
 
 ## Routes:
-[ _fill in text_ ]
+Routes: routes are done in a similar way, they are sorted by name, when you create a new one it is on the following format: "name+subject_name" with a link to the controller of the subject under the folder.
